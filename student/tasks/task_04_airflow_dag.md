@@ -110,3 +110,4 @@ git push origin feature/daily-metrics-dag
 - [ ] DAG запущен, все 3 задачи зелёные
 - [ ] Данные появились в sandbox.daily_metrics (проверили в DataGrip)
 - [ ] Создан MR на GitHub
+
